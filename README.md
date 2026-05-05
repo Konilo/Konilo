@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello there 👋
+
+Hello curious person.
+
+The projects you'll see here were made with care, for fun, and to solve real problems I encountered. Have a look around!
 
 <!--
 **Konilo/Konilo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
